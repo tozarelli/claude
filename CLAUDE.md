@@ -19,9 +19,16 @@ Conversar e escrever textos para clientes em português do Brasil.
 
 ## Estrutura do repositório
 - `CLAUDE.md`: este arquivo (regras e como o projeto funciona).
-- `memoria.md`: memória do negócio e das preferências de trabalho.
+- `memoria.md`: memória do negócio, pesquisa de leads e preferências de trabalho.
+- `pesquisa/estudios-yoga-sem-site.xlsx`: leads de estúdios de yoga sem site (zona oeste de SP e Osasco), com fonte por linha.
 
 Novas pastas (ex.: landing pages, CRM, automações) devem ser listadas aqui em uma linha cada.
 
 ## Pitch (resumo; ver memoria.md)
 Curto (até 120 palavras), próximo, focado no problema do cliente, termina com uma pergunta simples.
+
+## Pesquisa de leads
+Resumo; detalhes e pendências em [memoria.md](memoria.md).
+- Checar Google, Maps e Instagram (Claude em Chrome) antes de listar um estúdio.
+- Não alucinar: o que não for encontrado entra como "não encontrado"; toda linha da planilha tem fonte/evidência.
+- Contato só com revisão do Tozarelli, seguindo as regras de pitch acima.

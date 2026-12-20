@@ -25,3 +25,15 @@ Pagamento: 50% na entrada e 50% na entrega. Manutenção por boleto ou Pix mensa
 ## Regras
 - Nunca inventar dados sobre o estúdio/academia. Se não souber, pesquisar; se não achar, não inserir valores sobre o negócio.
 - Tudo que for enviado a um cliente passa pela revisão do Tozarelli antes.
+
+## Pesquisa de leads (estúdios sem site)
+- Região: zona oeste de São Paulo (Perdizes, Vila Leopoldina, Vila Madalena, Lapa, Butantã, Pinheiros) e Osasco.
+- Método: Google, Google Maps e Claude em Chrome para checar Instagram/Facebook/Maps (campo "Site").
+- Regra de ouro: não alucinar. O que não for encontrado fica marcado como "não encontrado"; nunca atribuir perfil ou contato sem confirmar (ex.: @yoganalapa é outro perfil).
+- Planilha: `pesquisa/estudios-yoga-sem-site.xlsx` (aba "Estúdios": 7 estúdios, com fonte/evidência por linha; aba "Não confirmados": o que ficou de fora e limitações).
+- Pendências: verificar Butantã e Pinheiros (Iyengar Yoga Butantã, Espaço Aquarela, Rodrigo Chica Yoga, Yoga Butantã Água Viva, Viveka Yoga Shala, Soul Yoga Mov); confirmar por telefone se o Cantinho do Yoga (Osasco) ainda funciona; achar o Instagram real do Yoga na Lapa; conferir "sem site" no Maps antes de abordar.
+- Casa Azul Yoga (Osasco) foi retirada: tem site (Yoga Pé no Chão).
+
+## Fluxo de trabalho
+- Novas funcionalidades/arquivos: sempre commit no GitHub `tozarelli/claude` (branch main).
+- Depois de atualizar o GitHub, atualizar CLAUDE.md e memoria.md com o que mudou.
