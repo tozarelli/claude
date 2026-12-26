@@ -20,6 +20,7 @@ Conversar e escrever textos para clientes em português do Brasil.
 ## Estrutura do repositório
 - `CLAUDE.md`: este arquivo (regras e como o projeto funciona).
 - `memoria.md`: memória do negócio e das preferências de trabalho.
+- `CRM-yoga-e-danca/`: CRM da Paz Yoga e Dance (app `index.html`, `INSTRUCOES.md`, testes).
 
 Novas pastas (ex.: landing pages, CRM, automações) devem ser listadas aqui em uma linha cada.
 

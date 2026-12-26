@@ -1,0 +1,4 @@
+Paz Yoga e Dance - CRM
+Abra index.html no navegador. Arquivo unico, dados salvos no navegador (localStorage).
+INSTRUCOES.md : instrucoes de criacao (design, modulos, regras, dados, testes).
+testes/ : scripts de QA (puppeteer-core + Chrome headless) usados pelos 5 subagentes.
