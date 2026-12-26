@@ -16,6 +16,7 @@ Conversar e escrever textos para clientes em português do Brasil.
 4. **Revisão antes de enviar:** nada é enviado a um cliente sem revisão do Tozarelli.
 5. **Nunca inventar dados** sobre o estúdio/academia. Se não souber, pesquisar; se não achar, não inserir.
 6. **Nunca commitar segredos** (chaves, senhas, tokens, `.env`).
+7. **CRM:** toda alteração em `CRM-yoga-e-danca/` é commitada e enviada (push) automaticamente ao GitHub, sem pedir de novo.
 
 ## Estrutura do repositório
 - `CLAUDE.md`: este arquivo (regras e como o projeto funciona).
